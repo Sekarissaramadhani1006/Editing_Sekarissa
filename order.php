@@ -25,7 +25,7 @@ if (!isset($_SESSION['id_user'])) {
 
 <head>
     <title>Order Jasa</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 
 <body>
